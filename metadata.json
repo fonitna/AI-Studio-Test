@@ -1,0 +1,5 @@
+{
+  "name": "YouChat AI Clone",
+  "description": "A smart search assistant that provides real-time answers with web citations using Gemini 2.5 Flash and Google Search Grounding.",
+  "requestFramePermissions": []
+}
